@@ -1,0 +1,13 @@
+NEXUS — QUICK START
+
+1) Install Node.js 20 LTS or newer.
+2) Extract this ZIP and open a terminal in the project folder.
+3) Run: npm run install:all
+4) Copy server/.env.example to server/.env and set JWT_SECRET to a long random value.
+5) Run: npm run dev
+6) Open: http://localhost:5173
+7) Register. Create a room with an encryption phrase (minimum 8 characters).
+8) Give your teammates the room code and exact same phrase. They register, then join.
+
+Backend health check: http://localhost:5000/api/health
+See README.md for architecture, security notes, and production deployment checklist.
